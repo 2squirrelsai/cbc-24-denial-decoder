@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Denial Decoder</title>
+<link rel="stylesheet" href="panel.css"></head>
+<body>
+  <header>
+    <h1>Denial Decoder</h1>
+    <p id="doc" role="status">Open an EOB or bill, then click the toolbar icon.</p>
+  </header>
+  <section id="deadline" hidden><p id="deadline-text"></p></section>
+  <section id="found" hidden>
+    <h2>Found <span class="sub">you can check these yourself</span></h2>
+    <ul id="found-list"></ul>
+  </section>
+  <section id="asking" hidden>
+    <h2>Worth asking about <span class="sub">not conclusions</span></h2>
+    <ul id="asking-list"></ul>
+  </section>
+  <section class="controls">
+    <label class="file">Upload your plan document
+      <input type="file" id="plan" accept=".pdf,.txt,.html,.docx">
+    </label>
+    <button id="draft" type="button" disabled>Draft appeal →</button>
+  </section>
+  <footer>
+    <p>This isn't medical or legal advice. Most billing errors are resolved with a
+       phone call — an appeal letter is the escalation, not the first step.</p>
+    <p>Your plan document and this bill stay on your computer unless you explicitly
+       choose to send a redacted excerpt.</p>
+    <p><a id="regulator" href="#">Find your state insurance regulator</a></p>
+  </footer>
+  <script type="module" src="panel.js"></script>
+</body>
+</html>

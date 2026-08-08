@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Denial Decoder — Options</title>
+<link rel="stylesheet" href="../panel/panel.css"></head>
+<body>
+  <h1>Denial Decoder</h1>
+  <h2>What this is, and isn't</h2>
+  <p style="color:var(--cbc-ink2);max-width:62ch">
+    This helps you read your own medical bill against your own insurance plan. It
+    is <strong>not medical advice and not legal advice</strong>. It never contacts
+    your insurer, never submits anything, and never predicts whether an appeal will
+    succeed. Everything it produces is a draft for you to review, edit, and send
+    yourself.
+  </p>
+  <h2>Where your data goes</h2>
+  <p style="color:var(--cbc-ink2);max-width:62ch">
+    By default, nowhere. Your bill and your plan document are read and analyzed on
+    this computer. If you choose to have an appeal letter drafted, personal details
+    are stripped out locally first and you'll see exactly what would be sent before
+    anything moves — each time, for each document.
+  </p>
+  <label><input type="checkbox" id="cloud"> Allow appeal letter drafting (sends a redacted excerpt)</label>
+  <h2>Your plan document</h2>
+  <button id="drop" type="button">Delete stored plan document</button>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

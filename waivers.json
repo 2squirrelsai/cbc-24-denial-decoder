@@ -1,0 +1,3 @@
+{
+  "_doc": "Per-app permission escalations beyond the base allowlist. Every entry needs a one-sentence justification that would survive Chrome Web Store review against the app's single-purpose declaration."
+}

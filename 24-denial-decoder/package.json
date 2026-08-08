@@ -1,0 +1,14 @@
+{
+  "name": "@cbc/denial-decoder",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Read an EOB or hospital bill against your own plan, find discrepancies, track appeal deadlines, draft an appeal you send.",
+  "scripts": {
+    "build": "node ../tools/build.mjs"
+  },
+  "dependencies": {
+    "@cbc/core": "file:../00-claude-browser-core"
+  },
+  "_depsReason": "@cbc/core is a vendored in-repo copy of the shared package (00-claude-browser-core), not a third-party dependency. It is inlined at build time by tools/build.mjs — MV3 forbids remotely hosted code and Chrome resolves neither bare specifiers nor node_modules at runtime. Zero third-party code enters the packaged extension. See TRUST-SPEC B5."
+}

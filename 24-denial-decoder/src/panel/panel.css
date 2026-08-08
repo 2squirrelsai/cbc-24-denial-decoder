@@ -1,0 +1,33 @@
+/* Extends @cbc/core panel/tokens.css (inlined at build time). */
+:root {
+  --cbc-bg:#0c0b0a; --cbc-bg2:#141210; --cbc-line:#2a2521;
+  --cbc-ink:#eeeae4; --cbc-ink2:#b0a79f; --cbc-ink3:#8d8279;
+  --cbc-accent:#d4b25e; --cbc-ok:#79c4c9; --cbc-warn:#c9a86c;
+  --cbc-font: ui-sans-serif, -apple-system, "Segoe UI", system-ui, sans-serif;
+}
+* { box-sizing:border-box; }
+body { margin:0; padding:14px; background:var(--cbc-bg); color:var(--cbc-ink);
+       font:14px/1.55 var(--cbc-font); }
+h1 { font-size:15px; margin:0 0 4px; }
+h2 { font-size:12px; letter-spacing:.1em; text-transform:uppercase;
+     color:var(--cbc-ink3); margin:18px 0 8px; }
+h2 .sub { text-transform:none; letter-spacing:0; font-weight:400; opacity:.7; }
+#doc { color:var(--cbc-ink2); font-size:13px; margin:0 0 10px; }
+#deadline { background:var(--cbc-bg2); border:1px solid var(--cbc-line);
+  border-left:3px solid var(--cbc-accent); border-radius:8px; padding:10px 12px; }
+ul { list-style:none; margin:0; padding:0; }
+.finding { border:1px solid var(--cbc-line); border-radius:8px; padding:10px 12px;
+  margin-bottom:8px; background:var(--cbc-bg2); }
+/* The two bases MUST look different. Deterministic reads as fact. */
+.finding.deterministic { border-left:3px solid var(--cbc-ok); }
+.finding.assisted      { border-left:3px dashed var(--cbc-warn); }
+.finding p { margin:0; font-size:13px; color:var(--cbc-ink2); }
+.controls { margin-top:18px; display:flex; flex-direction:column; gap:9px; }
+button { background:var(--cbc-ink); color:var(--cbc-bg); border:none;
+  border-radius:8px; padding:10px; font:600 14px var(--cbc-font); cursor:pointer; }
+button:disabled { background:transparent; color:var(--cbc-ink3);
+  border:1px solid var(--cbc-line); cursor:not-allowed; }
+footer { margin-top:20px; padding-top:12px; border-top:1px solid var(--cbc-line);
+  color:var(--cbc-ink3); font-size:12px; }
+footer p { margin:0 0 6px; }
+footer a { color:var(--cbc-ink2); }

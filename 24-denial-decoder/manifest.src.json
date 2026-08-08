@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Denial Decoder — understand your medical bill",
+  "version": "0.1.0",
+  "description": "Read an EOB or hospital bill against your own plan, find discrepancies, track appeal deadlines, draft an appeal you send.",
+  "minimum_chrome_version": "138",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "sidePanel",
+    "alarms",
+    "offscreen"
+  ],
+  "optional_host_permissions": [
+    "https://api.anthropic.com/*"
+  ],
+  "background": {
+    "service_worker": "src/sw/sw.js",
+    "type": "module"
+  },
+  "side_panel": {
+    "default_path": "src/panel/panel.html"
+  },
+  "options_page": "src/options/options.html",
+  "action": {
+    "default_title": "Decode this bill"
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  }
+}
